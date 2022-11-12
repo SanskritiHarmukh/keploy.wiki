@@ -3,7 +3,7 @@
 There are two ways to quickly install and run the Keploy Server:
 
 - [Helm Charts](#helm-charts): Deploying the Server to [Kubernetes](https://kubernetes.io/) is an easy way to improve collaboration amongst test QAs, SDEs, SDETs.
-- [Docker](#docker): Using `docker-compose` is recommended for individual developers to record, maintain and test locally.
+- [Binary](#binary): Install Keploy as a binary and run the server with just one command `keploy`. 
 
 We do not recommend using any of these methods in a full (production) environment.
 
