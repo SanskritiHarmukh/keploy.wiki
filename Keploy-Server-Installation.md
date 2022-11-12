@@ -11,7 +11,8 @@ We do not recommend using any of these methods in a full (production) environmen
 
 Keploy can also be installed to your Kubernetes cluster using the Helm chart. It automatically deploys a mongo instance using the [Bitnami Mongo Helm chart](https://github.com/bitnami/charts/tree/master/bitnami/mongodb)
 
-#### Installation
+<details>
+<summary>Installation</summary>
 
 ```shell
 helm upgrade -i keploy .
@@ -31,6 +32,8 @@ Then the keploy service should be accessible on http://127.0.0.1:6789
 
 To access Keploy though ingress, please add information about ingress in the [values.yaml](https://github.com/keploy/keploy/blob/main/deployment/keploy/values.yaml) file.
 
+</details>
+
 ## 2️⃣ Install Binary
 
 ### Prerequisites
@@ -47,14 +50,19 @@ docker container run -it -p27017:27017 mongo
 > Note that Testcases are exported as files in the repo by default
 
 
-### MacOS
+<details>
+<summary>MacOS</summary>
+
 ```shell
 curl --silent --location "https://github.com/keploy/keploy/releases/latest/download/keploy_darwin_all.tar.gz" | tar xz -C /tmp
 
 sudo mv /tmp/keploy /usr/local/bin && keploy
 ```
+</details>
 
-### Linux
+<details>
+<summary>Linux AMD</summary>
+
 ```shell
 curl --silent --location "https://github.com/keploy/keploy/releases/latest/download/keploy_linux_amd64.tar.gz" | tar xz -C /tmp
 
@@ -62,13 +70,18 @@ curl --silent --location "https://github.com/keploy/keploy/releases/latest/downl
 sudo mv /tmp/keploy /usr/local/bin && keploy
 ```
 
-### Linux ARM
+</details>
+
+<details>
+<summary>Linux ARM</summary>
+
 ```shell
 curl --silent --location "https://github.com/keploy/keploy/releases/latest/download/keploy_linux_arm64.tar.gz" | tar xz -C /tmp
 
 
 sudo mv /tmp/keploy /usr/local/bin && keploy
 ```
+</details>
 
 Voilà! 🧑🏻‍💻 We have the server running!
 
