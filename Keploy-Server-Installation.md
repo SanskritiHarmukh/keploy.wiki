@@ -33,7 +33,7 @@ To access Keploy though ingress, please add information about ingress in the [va
 
 ## 2️⃣ Install Binary
 
-#### Prerequisites
+### Prerequisites
 
 🛳️ [Install Docker](https://docs.docker.com/engine/install)
 
