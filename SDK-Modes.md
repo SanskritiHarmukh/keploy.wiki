@@ -1,4 +1,4 @@
-# SDK Modes ⏭️
+# Keploy SDK Modes ⏭️
 
 The Keploy SDKs modes can operated by setting ` KEPLOY_MODE` environment variable. There are 3 Keploy SDK modes:
 
