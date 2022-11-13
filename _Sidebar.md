@@ -23,4 +23,4 @@
 - [Hacktoberfest'22 🍁](https://github.com/SanskritiHarmukh/keploy/wiki/Hacktoberfest)
 
 ### Interact with us
-- [Keploy Socials 👥]()
+- [Community Support 👥](https://github.com/SanskritiHarmukh/keploy/wiki/Interact-with-Us)
