@@ -10,6 +10,7 @@ We do not recommend using any of these methods in a full (production) environmen
 ## 1️⃣ Helm Charts
 
 Keploy can also be installed to your Kubernetes cluster using the Helm chart. It automatically deploys a mongo instance using the [Bitnami Mongo Helm chart](https://github.com/bitnami/charts/tree/master/bitnami/mongodb)
+
 <h3>
 <details>
 <summary>Installation</summary>
@@ -34,6 +35,7 @@ To access Keploy though ingress, please add information about ingress in the [va
 
 </details>
 </h3>
+
 ## 2️⃣ Install Binary
 
 ### Prerequisites
