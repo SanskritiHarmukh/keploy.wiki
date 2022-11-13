@@ -42,3 +42,6 @@
 | **v0.1.5** | 30 January 2022 | [![](https://github.com/slayerjain.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.1.5
 | **v0.1.4** | 30 January 2022 | [![](https://github.com/slayerjain.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.1.4
 | **v0.1.3** | 28 January 2022 | [![](https://github.com/slayerjain.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.1.3
+| **v0.1.2** | 28 January 2022 | [![](https://github.com/slayerjain.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.1.2
+| **v0.1.1** | 28 January 2022 | [![](https://github.com/slayerjain.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.1.1
+| **v0.1.0** | 28 January 2022 | [![](https://github.com/slayerjain.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.1.0
