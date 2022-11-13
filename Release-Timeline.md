@@ -12,8 +12,16 @@
 | **v0.6.4** | 4 October 2022 | [![](https://github.com/slayerjain.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.6.4
 | **v0.6.3** | 4 October 2022 | [![](https://github.com/Pradhyuman-sharma.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.6.3
 | **v0.6.2** | 4 October 2022 | [![](https://github.com/slayerjain.png?size=50)](https://github.com/remarkablemark) [![](https://github.com/Sarthak160.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.6.2
-
-
-
-
+| **v0.5.6** | 21 September 2022 | [![](https://github.com/re-Tick.png?size=50)](https://github.com/remarkablemark) [![](https://github.com/Pradhyuman-sharma.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.5.6
+| **v0.5.5** | 12 September 2022 | [![](https://github.com/re-Tick.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.5.5
+| **v0.5.4** | 9 September 2022 | [![](https://github.com/re-Tick.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.5.4
+| **v0.5.3** | 8 September 2022 | [![](https://github.com/gouravkrosx.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.5.3
+| **v0.5.2** | 5 September 2022 | [![](https://github.com/re-Tick.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.5.2
+| **v0.5.1** | 30 August 2022 | [![](https://github.com/slayerjain.png?size=50)](https://github.com/remarkablemark) [![](https://github.com/re-Tick.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.5.1
+| **v0.5.0** | 25 August 2022 | [![](https://github.com/re-Tick.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.5.0
+| **v0.4.2** | 17 August 2022 | [![](https://github.com/re-Tick.png?size=50)](https://github.com/remarkablemark) [![](https://github.com/aksh-02.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.4.2
+| **v0.4.1** | 16 August 2022 | [![](https://github.com/slayerjain.png?size=50)](https://github.com/remarkablemark) [![](https://github.com/Sarthak160.png?size=50)](https://github.com/remarkablemark) [![](https://github.com/re-Tick.png?size=50)](https://github.com/remarkablemark) [![](https://github.com/Ayush7614.png?size=50)](https://github.com/remarkablemark)| https://github.com/keploy/keploy/releases/tag/v0.4.1
+| **v0.4.0** | 24 July 2022 | [![](https://github.com/Sarthak160.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.4.0
+| **v0.3.6** | 20 May 2022 | [![](https://github.com/siddharth2798.png?size=50)](https://github.com/remarkablemark) [![](https://github.com/re-Tick.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.3.6
+| **v0.3.5** | 23 June 2022 | [![](https://github.com/EdwinWalela.png?size=50)](https://github.com/remarkablemark) [![](https://github.com/khanjasir90.png?size=50)](https://github.com/remarkablemark) [![](https://github.com/re-Tick.png?size=50)](https://github.com/remarkablemark)  [![](https://github.com/Ayush7614.png?size=50)](https://github.com/remarkablemark)| https://github.com/keploy/keploy/releases/tag/v0.3.5
 
