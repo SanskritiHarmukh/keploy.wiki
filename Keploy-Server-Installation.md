@@ -1,4 +1,4 @@
-# Installation Methods
+# Installation Methods 🌐
 
 There are two ways to quickly install and run the Keploy Server:
 
