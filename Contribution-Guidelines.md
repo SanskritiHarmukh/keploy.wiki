@@ -6,7 +6,7 @@ If you don't know where to start contributing, ask us on our [Slack channel](htt
 
 ## Code of conduct
 
-Read our [Code of Conduct]() before contributing
+Read our [Code of Conduct](https://github.com/SanskritiHarmukh/keploy/wiki/Code-of-Conduct) before contributing
 
 ## How can I contribute?
 
