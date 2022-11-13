@@ -11,7 +11,7 @@ We do not recommend using any of these methods in a full (production) environmen
 
 Keploy can also be installed to your Kubernetes cluster using the Helm chart. It automatically deploys a mongo instance using the [Bitnami Mongo Helm chart](https://github.com/bitnami/charts/tree/master/bitnami/mongodb)
 
-<h3>
+
 <details>
 <summary>Installation</summary>
 
@@ -35,7 +35,7 @@ Then the keploy service should be accessible on http://127.0.0.1:6789
 To access Keploy though ingress, please add information about ingress in the [values.yaml](https://github.com/keploy/keploy/blob/main/deployment/keploy/values.yaml) file.
 
 </details>
-</h3>
+
 
 ## 2️⃣ Install Binary
 
@@ -52,7 +52,7 @@ docker container run -it -p27017:27017 mongo
 
 > Note that Testcases are exported as files in the repo by default
 
-<h3>
+
 <details>
 <summary>MacOS</summary>
 
@@ -85,7 +85,7 @@ curl --silent --location "https://github.com/keploy/keploy/releases/latest/downl
 sudo mv /tmp/keploy /usr/local/bin && keploy
 ```
 </details>
-</h3>
+
 Voilà! 🧑🏻‍💻 We have the server running!
 
 Now open the Keploy Console at [http://localhost:6789](http://localhost:6789)
