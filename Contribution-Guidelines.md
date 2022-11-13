@@ -25,3 +25,6 @@ In the process of shipping features quickly, we may forget to keep our docs up t
 
 #### ⚙️ Close a Bug / Feature issue
 We welcome contributions that help make keploy bug free & improve the experience of our users. You can also find issues tagged [Good First Issues](https://github.com/keploy/keploy/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
+
+#### 📈 Explore the Project board of Keploy
+We have a [project board](https://github.com/orgs/keploy/projects/2) created for keploy to keep a track of progress of work in all our main repositories. You can explore each one of them to kickstart your contribution.
