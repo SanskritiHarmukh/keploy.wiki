@@ -26,7 +26,7 @@
 - [Community Support 👥](https://github.com/SanskritiHarmukh/keploy/wiki/Interact-with-Us)
 - [Blogs 🖊️](https://keploy.hashnode.dev/)
 
-### See also
+### Quicklinks
 - [Keploy Website 🌐](https://keploy.io/)
 - [Keploy Documentation 📝](https://docs.keploy.io/)
 - [Keploy API Fellowship 🎓 ](https://fellowship.keploy.io/)
