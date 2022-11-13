@@ -14,4 +14,4 @@ Comparing the expected and actual responses for an API call happens at the [Kepl
 A Keploy SDK enables you to not call the external dependencies while testing APIs, eliminating the need to setup test-environment.
 This allows the application to use the full power of the programming language, and isolate itself from external dependencies.
 
-Choose programming language to integrate [Keploy SDK](/application-development).
+Choose programming language to integrate [Keploy SDK](https://docs.keploy.io/application-development).
