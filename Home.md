@@ -4,4 +4,4 @@ Keploy is a 100% open source platform that contributes towards making e2e testin
 
 
 
-<p align ="center"><img align="center" src = "https://user-images.githubusercontent.com/74777863/201527782-237dabbf-8548-48cd-b24d-989e97c52d66.gif" alt="how-keploy-works"/></p>
+![how-keploy-works](https://user-images.githubusercontent.com/74777863/201527782-237dabbf-8548-48cd-b24d-989e97c52d66.gif)
