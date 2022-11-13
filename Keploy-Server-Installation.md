@@ -15,6 +15,7 @@ Keploy can also be installed to your Kubernetes cluster using the Helm chart. It
 <details>
 <summary>Installation</summary>
 
+
 ```shell
 helm upgrade -i keploy .
 ```
