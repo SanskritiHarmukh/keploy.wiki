@@ -13,7 +13,7 @@ Keploy can also be installed to your Kubernetes cluster using the Helm chart. It
 
 
 <details>
-<summary>Installation</summary>
+<summary><b>Installation</b></summary>
 
 
 ```shell
@@ -54,7 +54,7 @@ docker container run -it -p27017:27017 mongo
 
 
 <details>
-<summary>MacOS</summary>
+<summary><b>MacOS</b></summary>
 
 ```shell
 curl --silent --location "https://github.com/keploy/keploy/releases/latest/download/keploy_darwin_all.tar.gz" | tar xz -C /tmp
@@ -64,7 +64,7 @@ sudo mv /tmp/keploy /usr/local/bin && keploy
 </details>
 
 <details>
-<summary>Linux AMD</summary>
+<summary><b>Linux AMD</b></summary>
 
 ```shell
 curl --silent --location "https://github.com/keploy/keploy/releases/latest/download/keploy_linux_amd64.tar.gz" | tar xz -C /tmp
@@ -76,7 +76,7 @@ sudo mv /tmp/keploy /usr/local/bin && keploy
 </details>
 
 <details>
-<summary>Linux ARM</summary>
+<summary><b>Linux ARM</b></summary>
 
 ```shell
 curl --silent --location "https://github.com/keploy/keploy/releases/latest/download/keploy_linux_arm64.tar.gz" | tar xz -C /tmp
