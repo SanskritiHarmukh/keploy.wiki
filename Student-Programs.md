@@ -6,7 +6,7 @@ Get into the world of APIs and API Testing with Keploy and help others grow with
 ![image](https://user-images.githubusercontent.com/74777863/201527014-3b4e37fd-d0d9-47df-91a8-6050d2091e28.png)
 ![image](https://user-images.githubusercontent.com/74777863/201527034-93867aa6-5e4b-47e3-8959-53ae5cbfd2a8.png)
 
-### Visit the [website](https://fellowship.keploy.io/) to know more!
+### 🌐 Visit the [website](https://fellowship.keploy.io/) to know more!
 
 ## 🤝 DevRel Program
 If you're a Devrel or want to become one, join the DevRel program for getting an exposure to strategies and tactics for building and nurturing a community of mutually beneficial relationships between organizations and developers.
@@ -16,5 +16,5 @@ If you're a Devrel or want to become one, join the DevRel program for getting an
 
 
 
-### Visit the [website](https://devrel.keploy.io/) to know more!
+### 🌐 Visit the [website](https://devrel.keploy.io/) to know more!
 
