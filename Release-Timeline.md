@@ -24,4 +24,21 @@
 | **v0.4.0** | 24 July 2022 | [![](https://github.com/Sarthak160.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.4.0
 | **v0.3.6** | 20 May 2022 | [![](https://github.com/siddharth2798.png?size=50)](https://github.com/remarkablemark) [![](https://github.com/re-Tick.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.3.6
 | **v0.3.5** | 23 June 2022 | [![](https://github.com/EdwinWalela.png?size=50)](https://github.com/remarkablemark) [![](https://github.com/khanjasir90.png?size=50)](https://github.com/remarkablemark) [![](https://github.com/re-Tick.png?size=50)](https://github.com/remarkablemark)  [![](https://github.com/Ayush7614.png?size=50)](https://github.com/remarkablemark)| https://github.com/keploy/keploy/releases/tag/v0.3.5
-
+| **v0.3.4** | 20 April 2022 | [![](https://github.com/slayerjain.png?size=50)](https://github.com/remarkablemark) [![](https://github.com/burntcarrot.png?size=50)](https://github.com/remarkablemark)| https://github.com/keploy/keploy/releases/tag/v0.3.4
+| **v0.3.3** | 20 April 2022 | [![](https://github.com/slayerjain.png?size=50)](https://github.com/remarkablemark) [![](https://github.com/Akshit42-hue.png?size=50)](https://github.com/remarkablemark) [![](https://github.com/ditsuke.png?size=50)](https://github.com/remarkablemark)  [![](https://github.com/Ayush7614.png?size=50)](https://github.com/remarkablemark)| https://github.com/keploy/keploy/releases/tag/v0.3.3
+| **v0.3.2** | 14 April 2022 | [![](https://github.com/slayerjain.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.3.2
+| **v0.3.1** | 13 April 2022 | [![](https://github.com/slayerjain.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.3.1
+| **v0.3.0** | 31 March 2022 | [![](https://github.com/slayerjain.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.3.0
+| **v0.2.4** | 2 March 2022 | [![](https://github.com/slayerjain.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.2.4
+| **v0.2.3** | 1 March 2022 | [![](https://github.com/slayerjain.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.2.3
+| **v0.2.2** | 22 February 2022 | [![](https://github.com/slayerjain.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.2.2
+| **v0.2.1** | 16 February 2022 | [![](https://github.com/slayerjain.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.2.1
+| **v0.2.0** | 15 February 2022 | [![](https://github.com/slayerjain.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.2.0
+| **v0.1.10** | 15 February 2022 | [![](https://github.com/slayerjain.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.1.10
+| **v0.1.9** | 15 February 2022 | [![](https://github.com/slayerjain.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.1.9
+| **v0.1.8** | 8 February 2022 | [![](https://github.com/slayerjain.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.1.8
+| **v0.1.7** | 8 February 2022 | [![](https://github.com/slayerjain.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.1.7
+| **v0.1.6** | 8 February 2022 | [![](https://github.com/slayerjain.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.1.6
+| **v0.1.5** | 30 January 2022 | [![](https://github.com/slayerjain.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.1.5
+| **v0.1.4** | 30 January 2022 | [![](https://github.com/slayerjain.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.1.4
+| **v0.1.3** | 28 January 2022 | [![](https://github.com/slayerjain.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.1.3
