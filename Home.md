@@ -5,7 +5,7 @@ Keploy is a 100% open source platform that contributes towards making e2e testin
 
 ![how-keploy-works](https://user-images.githubusercontent.com/74777863/201527782-237dabbf-8548-48cd-b24d-989e97c52d66.gif)
 
-# Why Keploy ⚡?
+# Why Keploy?
 
 ## 1️⃣ Automatic Mock Mutations
 Gone are the days where we used to spend hours writing mocks. Keploy understands the exact API calls and the correct response to reply with, including dynamic elements. So if you're using any external service like Databases, third party vendors, cloud services, etc Keploy will automatically mock their response hence eliminating need for external dependencies. Cut down on flaky tests with stable, repeatable environments.
