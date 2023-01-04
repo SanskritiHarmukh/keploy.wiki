@@ -2,7 +2,13 @@
 
 | Version | Release date | Contributors | Notes |
 |:-------|:-----------|:----------------------:|:----------------------------------:|
-| **v0.7.5 (Latest)** | 9 November 2022 | [![](https://github.com/slayerjain.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.7.5
+| **v0.7.11** | 3 January 2023 | [![](https://github.com/re-Tick.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.7.11
+| **v0.7.10** | 3 January 2023 | [![](https://github.com/re-Tick.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.7.10
+| **v0.7.9** | 3 January 2023 | [![](https://github.com/Rajpratik71.png?size=50)](https://github.com/remarkablemark) [![](https://github.com/slayerjain.png?size=50)](https://github.com/remarkablemark) [![](https://github.com/gouravkrosx.png?size=50)](https://github.com/remarkablemark) [![](https://github.com/Sarthak160.png?size=50)](https://github.com/remarkablemark) [![](https://github.com/re-Tick.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.7.9
+| **v0.7.8** | 28 December 2022 | [![](https://github.com/slayerjain.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.7.8
+| **v0.7.7** | 27 December 2022 | [![](https://github.com/slayerjain.png?size=50)](https://github.com/remarkablemark) [![](https://github.com/SanskritiHarmukh.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.7.7
+| **v0.7.6** | 8 December 2022 | [![](https://github.com/Sarthak160.png?size=50)](https://github.com/remarkablemark) [![](https://github.com/Sonichigo.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.7.6
+| **v0.7.5** | 9 November 2022 | [![](https://github.com/slayerjain.png?size=50)](https://github.com/remarkablemark) | https://github.com/keploy/keploy/releases/tag/v0.7.5
 | **v0.7.4** | 8 November 2022 | [![](https://github.com/slayerjain.png?size=50)](https://github.com/remarkablemark) [![](https://github.com/gouravkrosx.png?size=50)](https://github.com/remarkablemark)| https://github.com/keploy/keploy/releases/tag/v0.7.4
 | **v0.7.3** | 3 November 2022 | [![](https://github.com/slayerjain.png?size=50)](https://github.com/remarkablemark) [![](https://github.com/gouravkrosx.png?size=50)](https://github.com/remarkablemark) [![](https://github.com/PankhudiB.png?size=50)](https://github.com/remarkablemark) [![](https://github.com/Shivansh-yadav13.png?size=50)](https://github.com/remarkablemark)| https://github.com/keploy/keploy/releases/tag/v0.7.3
 | **v0.7.2** | 31 October 2022 | [![](https://github.com/slayerjain.png?size=50)](https://github.com/remarkablemark)| https://github.com/keploy/keploy/releases/tag/v0.7.2
